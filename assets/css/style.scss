@@ -1,0 +1,62 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+* {
+  font-family: "Times New Roman", Times, serif !important;
+}
+
+.main-content code {
+  font-weight: bold !important;
+  background: none !important;
+  padding: 0 !important;
+  border: none !important;
+  color: inherit !important;
+  font-size: inherit !important;
+}
+
+.main-content table {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.main-content table th,
+.main-content table td {
+  border: none;
+  border-bottom: 1px solid #e6e6e6;
+  padding: 16px 20px;
+  color: #202124;
+  background: #ffffff;
+}
+
+.main-content table th {
+  font-weight: 600;
+}
+
+.main-content table tr:last-child td {
+  border-bottom: none;
+}
+
+.main-content ol > li {
+  margin-bottom: 0.8em;
+}
+
+.main-content ol ul {
+  list-style: none;
+  padding-left: 2.5em;
+  margin-top: 0.3em;
+}
+
+.main-content ol ul li::before {
+  content: "– ";
+}
+
+.main-content strong {
+  font-weight: bold;
+}
